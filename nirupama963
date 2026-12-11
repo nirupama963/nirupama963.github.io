@@ -1,0 +1,1 @@
+Computer Science student specializing in AI & ML, with a keen interest in technology and innovation. Serving as a CSM Department Coordinator and Youth for Seva Coordinator, I enjoy taking initiative, working with teams, and exploring opportunities to learn, collaborate, and grow.
